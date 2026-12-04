@@ -1,0 +1,16 @@
+rank,symbol,security_name,ltp,percent_change,turnover,qty,total_trades,attractiveness_score,suggestion_reason,is_suggested
+1,HATHY,Hathway Investment Nepal Limited,418.0,1.9512,139495138.8,345971.0,335.0,93.0,High turnover (liquid); Active trading; Steady positive move,1
+2,RSML,Reliance Spinning Mills Limited,2885.0,0.7332,46679056.4,16158.0,207.0,65.74,Decent turnover; Active trading; Steady positive move,1
+3,HBL,Himalayan Bank Limited,208.2,0.5797,3291627.7,15669.0,102.0,47.03,Steady positive move; Mid 52-week range,1
+4,MAKAR,Makar Jitumaya Suri Hydropower Limited,467.0,1.1041,8637218.9,18473.0,75.0,46.95,Steady positive move; Mid 52-week range,1
+5,KKHC,Khanikhola Hydropower Co. Ltd.,254.0,0.5941,2311149.0,9210.0,42.0,43.17,Steady positive move; Mid 52-week range,1
+6,GVL,Green Ventures Limited,546.8,2.2056,4146793.4,7638.0,28.0,42.86,Steady positive move; Mid 52-week range,1
+7,SHIVM,SHIVAM CEMENTS LTD,665.0,0.3017,3233715.0,4865.0,20.0,42.12,Steady positive move; Mid 52-week range,1
+8,HPPL,Himalayan Power Partner Ltd.,422.0,0.8363,3751278.0,8805.0,15.0,41.97,Steady positive move; Mid 52-week range,1
+9,SAPIL,Sarvottam Paints Industries Limited,847.0,0.7134,895102.1,1054.0,28.0,41.93,Steady positive move; Mid 52-week range,1
+10,SNORL,Snow Rivers Limited,661.1,1.692,2103560.4,3187.0,19.0,41.74,Steady positive move; Mid 52-week range,1
+11,SGHC,Swet-Ganga Hydropower & Construction Limited ,366.0,0.8264,661431.0,1800.0,16.0,41.14,Steady positive move; Mid 52-week range,1
+12,ADBL,Agricultural Development Bank Limited,364.9,0.8011,14844313.8,40832.0,142.0,39.73,Steady positive move; Near 52-week high,1
+13,KBSH,Kutheli Bukhari Small Hydropower Limited,958.0,2.2412,4219529.1,4445.0,47.0,37.02,Steady positive move; Near 52-week low (higher risk),1
+14,SIKLES,Sikles Hydropower Limited,536.0,1.0044,3216207.4,5971.0,45.0,36.61,Steady positive move; Near 52-week low (higher risk),1
+15,ENL,Emerging Nepal Limited,474.0,0.894,3936579.3,8315.0,29.0,35.86,Steady positive move; Near 52-week low (higher risk),1

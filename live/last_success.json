@@ -1,0 +1,10 @@
+{
+  "pulled_at_local": "2026-12-04T05:57:35+00:00",
+  "market_is_open": "OPEN",
+  "market_as_of": "2026-12-04T11:40:58.428683",
+  "business_date": "2026-12-04",
+  "row_count_market": 272,
+  "suggestion_count": 15,
+  "source": "nepseman-api / nepalstock (unofficial)",
+  "disclaimer": "Educational use only. Suggestions are liquidity/momentum heuristics, not investment advice."
+}
