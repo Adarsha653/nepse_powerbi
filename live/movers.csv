@@ -1,0 +1,46 @@
+rank,list_type,symbol,security_name,ltp,percent_change,point_change,turnover,qty,total_trades
+1,gainer,NFS,Nepal Finance Ltd.,465.0,6.63,28.9,17736717.6,38767.0,198.0
+2,gainer,SYPNL,SY Panel Nepal Limited,1114.0,4.7,50.0,63363634.5,59394.0,794.0
+3,gainer,MKCL,Muktinath Krishi Company Limited,560.5,4.67,25.0,91098256.1,166926.0,780.0
+4,gainer,MMF1,Mega Mutual Fund -1,9.4,4.44,0.4,1581026.38,172554.0,39.0
+5,gainer,GBIMESY2,Global IME Sammunat Yojana -2,9.4,3.52,0.32,262507.0,27600.0,10.0
+6,gainer,KSBBLD87,9% Kamana Sewa Bikas Bank Limited Debenture 2087,1174.3,3.0,34.2,117322.5,100.0,2.0
+7,gainer,NSY,Nepal Life Samriddhi Lagani Yojana,9.29,2.88,0.26,425938.0,46000.0,21.0
+8,gainer,SNORL,Snow Rivers Limited,679.0,2.86,18.9,9579629.0,14246.0,164.0
+9,gainer,RBCL,Rastriya Beema Company Limited,14090.0,2.85,390.0,3413325.0,243.0,15.0
+10,gainer,GHL,Ghalemdi Hydro Limited,319.0,2.84,8.8,87316393.9,275709.0,424.0
+11,gainer,RBBF40,RBB Focus 40,9.4,2.73,0.25,524024.09,55759.0,11.0
+12,gainer,SKHEL,Suryakunda Hydro Electric Limited,689.9,2.72,18.3,1150580.1,1697.0,49.0
+13,gainer,MNMF2,Muktinath Mutual Fund 2,9.19,2.57,0.23,182420.2,20295.0,135.0
+14,gainer,NICFC,NIC Asia Flexi CAP Fund,9.2,2.56,0.23,25418.0,2800.0,16.0
+15,gainer,SFMF,Sunrise First Mutual Fund,10.1,2.54,0.25,101000.0,10000.0,1.0
+1,loser,SARBTM,Sarbottam Cement Limited,703.0,-3.7,-27.0,13444704.2,18970.0,259.0
+2,loser,KSY,Kumari Sabal Yojana,9.01,-3.33,-0.31,16282.0,1800.0,6.0
+3,loser,MATRI,Matribhumi Lagubitta Bittiya Sanstha Limited,640.0,-3.18,-21.0,615540.5,952.0,26.0
+4,loser,AVYAN,Aviyan Laghubitta Bittiya Sanstha Limited,968.0,-3.1,-31.0,507938.0,529.0,21.0
+5,loser,C30MF,Citizens Super 30 Mutual Fund,9.11,-3.09,-0.29,709567.0,76700.0,13.0
+6,loser,GBILD86/87,Global IME Bank Limited Debenture 2086/87,1122.0,-2.92,-33.7,28050.0,25.0,1.0
+7,loser,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,1312.0,-2.81,-38.0,24914.0,19.0,2.0
+8,loser,NBLD85,Nabil Debenture 2085,1055.1,-2.76,-29.9,31653.0,30.0,1.0
+9,loser,SMPDA,Sampada Laghubitta Bittiya Sanstha Limited,672.0,-2.75,-19.0,432273.8,639.0,21.0
+10,loser,MABEL,Mabilung Energy Limited,440.0,-2.68,-12.1,3251905.5,7256.0,94.0
+11,loser,RMF2,RBB Mutual Fund 2,9.4,-2.49,-0.24,15353.0,1600.0,4.0
+12,loser,BANDIPUR,Bandipur Cablecar and Tourism Limited,461.0,-2.33,-11.0,12978014.3,28242.0,323.0
+13,loser,ECL,Everest Colour Limited,913.3,-2.32,-21.7,8687047.8,9525.0,182.0
+14,loser,HRL,Himalayan Reinsurance Limited,443.5,-2.31,-10.5,65263740.5,146927.0,1039.0
+15,loser,MLBS,Manushi Laghubitta Bittiya Sanstha Limited,890.3,-2.16,-19.7,177241.0,195.0,9.0
+1,turnover,GVL,Green Ventures Limited,548.0,1.8587,10.0,380100503.2,694913.0,1690.0
+2,turnover,LSL,Laxmi Sunrise Bank Limited,275.0,-0.0364,-0.1,123926713.5,447908.0,342.0
+3,turnover,MKCL,Muktinath Krishi Company Limited,560.5,4.6685,25.0,91098256.1,166926.0,780.0
+4,turnover,HDL,Himalayan Distillery Limited,1317.0,0.1521,2.0,89758209.3,67995.0,835.0
+5,turnover,GHL,Ghalemdi Hydro Limited,319.0,2.8369,8.8,87316393.9,275709.0,424.0
+6,turnover,PHCL,Peoples Hydropower Company Limited,383.5,0.419,1.6,78396020.3,203985.0,540.0
+7,turnover,RSML,Reliance Spinning Mills Limited,2760.0,0.1451,4.0,77051450.5,28059.0,360.0
+8,turnover,GBIME,Global IME Bank Limited,283.1,0.5684,1.6,75771542.6,267462.0,525.0
+9,turnover,HRL,Himalayan Reinsurance Limited,443.5,-2.3128,-10.5,65263740.5,146927.0,1039.0
+10,turnover,SYPNL,SY Panel Nepal Limited,1114.0,4.6992,50.0,63363634.5,59394.0,794.0
+11,turnover,ADBL,Agricultural Development Bank Limited,364.9,1.9274,6.9,57915241.4,160038.0,447.0
+12,turnover,CFCL,Central Finance Co. Ltd.,577.0,1.0508,6.0,46473941.7,80759.0,221.0
+13,turnover,KBL,Kumari Bank Limited,235.9,0.383,0.9,45889846.0,195277.0,368.0
+14,turnover,SAHAS,Sahas Urja Limited,751.0,0.267,2.0,45789789.8,61107.0,365.0
+15,turnover,LBBL,Lumbini Bikas Bank Ltd.,532.0,0.7958,4.2,44611024.9,84090.0,196.0

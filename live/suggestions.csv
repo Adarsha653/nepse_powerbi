@@ -1,0 +1,16 @@
+rank,symbol,security_name,ltp,percent_change,turnover,qty,total_trades,attractiveness_score,suggestion_reason,is_suggested
+1,GVL,Green Ventures Limited,548.0,1.8587,380100503.2,694913.0,1690.0,100.0,High turnover (liquid); Active trading; Steady positive move,1
+2,SOHL,Solu Hydropower Limited,622.0,0.5334,22893103.8,36794.0,578.0,49.25,Steady positive move; Mid 52-week range,1
+3,KBL,Kumari Bank Limited,235.9,0.383,45889846.0,195277.0,368.0,49.18,Steady positive move; Mid 52-week range,1
+4,CFCL,Central Finance Co. Ltd.,577.0,1.0508,46473941.7,80759.0,221.0,47.51,Steady positive move; Mid 52-week range,1
+5,HBL,Himalayan Bank Limited,205.8,0.3902,12480498.1,60890.0,495.0,47.17,Steady positive move; Mid 52-week range,1
+6,AKJCL,Ankhu Khola Jalvidhyut Company Ltd,316.7,0.9885,30070675.6,94865.0,281.0,46.49,Steady positive move; Mid 52-week range,1
+7,PRVU,Prabhu  Bank Limited,188.5,0.5333,20447129.0,108435.0,335.0,46.12,Steady positive move; Mid 52-week range,1
+8,RFPL,River Falls Power Limited,381.0,0.847,30901577.9,80999.0,240.0,46.09,Steady positive move; Mid 52-week range,1
+9,LEC,Liberty Energy Company Limited,224.9,1.0787,25283546.9,112823.0,259.0,45.73,Steady positive move; Mid 52-week range,1
+10,BHL,Balephi Hydropower Limited,216.0,1.029,20595848.8,95800.0,295.0,45.66,Steady positive move; Mid 52-week range,1
+11,SONA,Sonapur Minerals And Oil Limited,422.9,1.1722,30791155.8,72668.0,198.0,45.58,Steady positive move; Mid 52-week range,1
+12,HURJA,Himalaya Urja Bikas Company Limited,277.0,0.3623,24878271.8,90043.0,248.0,45.55,Steady positive move; Mid 52-week range,1
+13,BFC,Best Finance Company Ltd.,496.0,1.2245,28788314.0,58212.0,152.0,44.83,Steady positive move; Mid 52-week range,1
+14,HDHPC,Himal Dolakha Hydropower Company Limited,205.5,0.7353,16163525.8,78966.0,246.0,44.61,Steady positive move; Mid 52-week range,1
+15,MEPDL,Mount Everest Power Development Limited,567.5,2.05,7296151.6,12904.0,310.0,44.44,Steady positive move; Mid 52-week range,1
