@@ -1,0 +1,46 @@
+rank,list_type,symbol,security_name,ltp,percent_change,point_change,turnover,qty,total_trades
+1,gainer,LSH12,LS Horizon 12,9.48,4.18,0.38,46180.0,4900.0,8.0
+2,gainer,ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,4840.0,3.84,179.0,4601843.5,962.0,65.0
+3,gainer,NMBUR93/94,NMB Energy Bond 4% - 2093/94 ,941.7,3.69,33.5,70412.5,75.0,3.0
+4,gainer,SIPD,Shikhar power Development Limited,532.0,3.54,18.2,48615420.3,92208.0,466.0
+5,gainer,UMHL,United Modi Hydropower Ltd.,510.0,3.24,16.0,20031281.6,39882.0,148.0
+6,gainer,LSD92,7% Laxmi Sunrise Debenture 2092,1205.0,2.98,34.9,4578852.0,3817.0,44.0
+7,gainer,MKJC,Mailung Khola Jal Vidhyut Company Limited,283.0,2.95,8.1,4288250.9,15358.0,61.0
+8,gainer,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,1334.0,2.62,34.0,62857.8,48.0,3.0
+9,gainer,USHL,Upper Syange Hydropower Limited,469.9,2.6,11.9,372323.9,796.0,16.0
+10,gainer,KAHL,Kalanga Hydro Limited,397.0,2.48,9.6,6795678.0,17210.0,299.0
+11,gainer,ICFCD88,9% ICFC Finance Limited Debenture 2088,1230.0,2.47,29.7,455300.0,375.0,10.0
+12,gainer,SHLB,Shrijanshil Laghubitta Bittiya Sanstha Limited,1230.0,2.3,27.7,119356.0,97.0,6.0
+13,gainer,SGHL,Sanigad Hydro Limited,453.0,2.3,10.2,24624787.1,54765.0,584.0
+14,gainer,CKHL,Chirkhwa Hydropower Limited ,432.5,2.0,8.5,25942687.7,60289.0,267.0
+15,gainer,LUK,Laxmi Unnati Kosh,9.7,2.0,0.19,18153.0,1900.0,3.0
+1,loser,ECL,Everest Colour Limited,924.0,-3.21,-30.6,3568093.3,3863.0,65.0
+2,loser,BNL,Bottlers Nepal (Balaju) Limited,14210.5,-3.0,-439.5,284210.0,20.0,1.0
+3,loser,MBLD87,8.5% Machhapuchchhre Debenture 2087,1125.2,-3.0,-34.8,5626.0,5.0,1.0
+4,loser,RMF2,RBB Mutual Fund 2,9.46,-2.97,-0.29,1921.0,200.0,2.0
+5,loser,JFL,Janaki Finance Company Limited,236.1,-2.84,-6.9,3641557.4,15315.0,113.0
+6,loser,SLBSL,Samudayik Laghubitta Bittiya Sanstha Limited,710.0,-2.73,-19.9,1093212.0,1554.0,32.0
+7,loser,EDBL,Excel Development Bank Ltd.,535.0,-2.73,-15.0,4747798.0,8788.0,39.0
+8,loser,RBBD83,8.5% RBBL Debenture 2083,1041.0,-2.7,-28.9,26025.0,25.0,1.0
+9,loser,SHINED,Shine Resunga Debenture,1167.0,-2.66,-31.9,14134.0,12.0,2.0
+10,loser,RURU,Ru Ru Jalbidhyut Pariyojana Limited,599.0,-2.6,-16.0,11551698.5,19244.0,64.0
+11,loser,MKHL,Mai Khola Hydropower Limited,484.1,-2.6,-12.9,1713897.0,3486.0,37.0
+12,loser,NBLD85,Nabil Debenture 2085,1095.0,-2.23,-25.0,97455.0,89.0,1.0
+13,loser,CREST,Crest Micro Life Insurance Limited,845.0,-2.2,-19.0,4333257.0,5090.0,111.0
+14,loser,SPIL,Siddhartha Premier Insurance Limited,560.0,-2.1,-12.0,241413.7,428.0,13.0
+15,loser,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,563.0,-2.07,-11.9,543324.1,962.0,23.0
+1,turnover,SHIVM,SHIVAM CEMENTS LTD,647.2,-1.6413,-10.8,135332518.42,208064.0,752.0
+2,turnover,NIMB,Nepal Investment Mega Bank Limited,216.2,-0.689,-1.5,78113693.3,360165.0,594.0
+3,turnover,RSML,Reliance Spinning Mills Limited,2699.8,-0.9611,-26.2,57000929.7,21130.0,266.0
+4,turnover,RFPL,River Falls Power Limited,377.0,-0.5015,-1.9,56534471.2,148878.0,419.0
+5,turnover,TAMOR,Sanima Middle Tamor Hydropower Limited,602.0,-0.4794,-2.9,52756266.2,87906.0,286.0
+6,turnover,SAHAS,Sahas Urja Limited,753.0,0.8437,6.3,52723433.7,70242.0,352.0
+7,turnover,LSL,Laxmi Sunrise Bank Limited,280.0,0.1073,0.3,52172791.5,186841.0,183.0
+8,turnover,SIPD,Shikhar power Development Limited,532.0,3.5422,18.2,48615420.3,92208.0,466.0
+9,turnover,NRN,NRN Infrastructure and Development Limited,1363.0,-0.1538,-2.1,47986813.4,35042.0,160.0
+10,turnover,GBIME,Global IME Bank Limited,282.0,-0.3534,-1.0,46124425.2,163027.0,383.0
+11,turnover,NMB,NMB Bank Limited,282.4,-0.212,-0.6,42432626.9,150205.0,182.0
+12,turnover,GHL,Ghalemdi Hydro Limited,307.2,0.3922,1.2,41342093.6,134458.0,226.0
+13,turnover,HATHY,Hathway Investment Nepal Limited,410.0,-0.1704,-0.7,40895253.8,99695.0,405.0
+14,turnover,ADBL,Agricultural Development Bank Limited,358.0,-0.2786,-1.0,40159820.1,112270.0,155.0
+15,turnover,HDL,Himalayan Distillery Limited,1298.0,0.2317,3.0,39156118.3,30155.0,319.0
