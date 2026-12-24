@@ -1,0 +1,46 @@
+rank,list_type,symbol,security_name,ltp,percent_change,point_change,turnover,qty,total_trades
+1,gainer,BGWT,Bhagawati Hydropower Development Company Limited,467.0,6.16,27.1,4009146.6,8688.0,89.0
+2,gainer,LSH12,LS Horizon 12,9.38,3.65,0.33,22398.0,2400.0,5.0
+3,gainer,GBILD86/87,Global IME Bank Limited Debenture 2086/87,1184.5,3.0,34.5,222398.5,190.0,3.0
+4,gainer,LBBLD89,11% L.B.B.L. Debenture 2089,1344.0,2.99,39.0,235190.0,175.0,5.0
+5,gainer,NICBF,NIC Asia Balanced Fund,9.34,2.98,0.27,1841.0,200.0,2.0
+6,gainer,JSLBB,Janautthan Samudayic Laghubitta Bittya Sanstha Limited,779.0,2.91,22.0,594988.1,813.0,21.0
+7,gainer,KEF,Kumari Equity Fund,9.93,2.9,0.28,260649.0,26310.0,9.0
+8,gainer,LSL,Laxmi Sunrise Bank Limited,291.9,2.78,7.9,152562636.0,527526.0,722.0
+9,gainer,NBF2,NABIL BALANCED FUND-2,9.25,2.66,0.24,163345.9,17750.0,10.0
+10,gainer,RNLI,Reliable Nepal Life Insurance Limited,443.0,2.55,11.0,27920126.3,64056.0,229.0
+11,gainer,GBIME,Global IME Bank Limited,297.0,2.45,7.1,224173035.1,762173.0,1457.0
+12,gainer,RSY2,Reliable Samriddhi Yojana -2,9.2,2.45,0.22,11825.0,1310.0,12.0
+13,gainer,SBID2090,7% Nepal SBI Bank Debenture 2090,1239.0,2.4,29.0,13711723.0,11067.0,3.0
+14,gainer,BNL,Bottlers Nepal (Balaju) Limited,14537.0,2.37,337.0,145370.0,10.0,1.0
+15,gainer,RAWA,Rawa Energy Development Limited,425.8,2.11,8.8,12542993.0,29717.0,175.0
+1,loser,SINDU,Sindhu Bikash Bank Ltd,333.2,-15.0,-58.8,55115203.0,154110.0,928.0
+2,loser,JFL,Janaki Finance Company Limited,206.5,-10.99,-25.5,23815004.9,112357.0,613.0
+3,loser,SMB,Support Microfinance Bittiya Sanstha Ltd.,1601.0,-5.73,-97.4,4067031.0,2524.0,58.0
+4,loser,EBLD91,Everest Bank Limited Debenture 2091,1185.0,-5.2,-65.0,211575.0,175.0,3.0
+5,loser,ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,4843.1,-4.08,-205.9,19761175.8,3986.0,131.0
+6,loser,JBLB,Jeevan Bikas Laghubitta  Bittya Sanstha Ltd,1065.0,-3.45,-38.0,14886933.2,13899.0,262.0
+7,loser,CREST,Crest Micro Life Insurance Limited,768.0,-3.27,-26.0,9577952.6,12532.0,174.0
+8,loser,UNLB,Unique Nepal Laghubitta Bittiya Sanstha Limited,1056.0,-3.02,-32.9,640560.0,606.0,13.0
+9,loser,CKHL,Chirkhwa Hydropower Limited ,444.1,-3.01,-13.8,22157827.1,49233.0,227.0
+10,loser,NIBSF2,NIBL Samriddhi Fund -2,8.65,-2.81,-0.25,15142.5,1750.0,4.0
+11,loser,PROFL,Progressive Finance Limited,335.0,-2.62,-9.0,729078.4,2170.0,17.0
+12,loser,ENL,Emerging Nepal Limited,465.0,-2.52,-12.0,41023346.5,88845.0,343.0
+13,loser,MHL,Mandakini Hydropower Limited,477.0,-2.41,-11.8,12439019.0,25829.0,133.0
+14,loser,MEPDL,Mount Everest Power Development Limited,574.0,-2.38,-14.0,6440829.5,11109.0,189.0
+15,loser,SICL,Shikhar Insurance Co. Ltd.,516.0,-2.35,-12.4,6500406.4,12513.0,101.0
+1,turnover,NIMB,Nepal Investment Mega Bank Limited,222.7,1.2273,2.7,271223426.8,1216975.0,1442.0
+2,turnover,SAHAS,Sahas Urja Limited,752.1,-2.0703,-15.9,245894126.3,324122.0,1954.0
+3,turnover,GBIME,Global IME Bank Limited,297.0,2.4491,7.1,224173035.1,762173.0,1457.0
+4,turnover,KBL,Kumari Bank Limited,240.8,2.0339,4.8,169770123.4,708279.0,984.0
+5,turnover,LSL,Laxmi Sunrise Bank Limited,291.9,2.7817,7.9,152562636.0,527526.0,722.0
+6,turnover,ADBL,Agricultural Development Bank Limited,362.0,0.6115,2.2,133674404.8,373123.0,535.0
+7,turnover,PCBL,Prime Commercial Bank Ltd.,279.0,1.4545,4.0,99293604.2,356661.0,431.0
+8,turnover,GHL,Ghalemdi Hydro Limited,295.0,-1.0067,-3.0,90154481.5,304759.0,437.0
+9,turnover,UNHPL,Union Hydropower Limited,394.7,1.7268,6.7,85436388.3,216856.0,445.0
+10,turnover,PRVU,Prabhu  Bank Limited,194.0,1.9979,3.8,82223415.5,426206.0,887.0
+11,turnover,HATHY,Hathway Investment Nepal Limited,401.0,-0.7426,-3.0,74409915.4,184913.0,699.0
+12,turnover,LBBL,Lumbini Bikas Bank Ltd.,526.9,0.8807,4.6,70672124.2,134366.0,274.0
+13,turnover,CZBIL,Citizens Bank International Limited,230.0,1.7699,4.0,67061059.8,291995.0,444.0
+14,turnover,NGPL,Ngadi Group Power Ltd.,384.0,-0.7752,-3.0,63919739.8,166343.0,486.0
+15,turnover,SINDU,Sindhu Bikash Bank Ltd,333.2,-15.0,-58.8,55115203.0,154110.0,928.0
